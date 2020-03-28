@@ -22,10 +22,13 @@ If your country has more than one band available for use you may wish to check w
 ### GPS
 A GPS is recommended. If your module does not have a GPS module location information can be obtained from mobile device via Bluetooth. Additionally correct time of day is needed, that is provided by GPS module by default, but if your board does not have a GPS it can obtain the time from other nodes in the mesh that do have a GPS.
 ### Screen
-A screen is recommended for Bluetooth pairing, status/debug messages, direction finding etc. An OLED I2C SSD1306 0.96" 128x64px is currently supported. If you buy a module without a screen you can buy a screen for only a few $€£. They are available as blue, white and dual blue/yellow, or blue/red the dual color have have a few rows of pixels at the top or bottom depending on which way you mount it, which are yellow/red and the rest of the screen is blue, so it's really two screens joined together. If you buy a screen to add later pay attention to the pin layout and make sure you buy an I2C screen not an SPI one. On TT-GO T-Beam the I2C pins are by default SCL (SCK) is on pin 22 and SDA is PIN 21, 3.3V and GND pins are nearby so with a bit of realigning the PINS the screen pins can fit directly in the pin headers on the TT-GO T-Beam, see pics below:
+A screen is recommended for Bluetooth pairing, status/debug messages, direction finding etc. An OLED I2C SSD1306 0.96" 128x64px is currently supported. Without a screen you will need to connect your module to a USB port on your computers and use a serial terminal emulator set to 115200baud to obtain the pairing code. If you buy a module without a screen you can buy one for only a few $€£. They are available as blue, white and dual blue/yellow, or blue/red the dual color have have a few rows of pixels at the top or bottom depending on which way you mount it, which are yellow/red and the rest of the screen is blue, so it's really two screens joined together. If you buy a screen to add later pay attention to the pin layout and make sure you buy an I2C screen not an SPI one. On TT-GO T-Beam the I2C pins are by default SCL (SCK) is on pin 22 and SDA is PIN 21, 3.3V and GND pins are nearby so with a bit of realigning the PINS the screen pins can fit directly in the pin headers on the TT-GO T-Beam, see pics below:
 ![Attach A screen](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ScreenOrientation.png)
+
 A bit of pin bending to make it fit
+
 ![Screen pins location](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ScreenPins.png)
+
 Pin numbering.
 
 Soldering optional. You do not necessarily need to solder the pins if you are not confident with a soldering iron, just bend the pins slightly after fitment so the screen cannot fall off.
