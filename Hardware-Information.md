@@ -22,6 +22,8 @@ If you country has more than one band available for use you may wish to check wh
 ### GPS
 A GPS is recommended. If your module does not have a GPS module location information can be obtained from mobile device via Bluetooth. Additionally correct time of day is needed, that info is provided by GPS module by default, but if your board does not have a GPS it can obtain the time from other nodes in the mesh that do have a GPS.
 ### Screen
-A screen is recommended for Bluetooth pairing, status messages, direction finding
+A screen is recommended for Bluetooth pairing, status/debug messages, direction finding etc. An OLED I2C SSD1306 0.96" 128x64px is currently supported. Screen are If you buy an ESP32 without a screen you can buy one for only a few $€£. If you buy a screen to add later pay attention to the pin layout and make sure you buy an I2C screen not an SPI one. On TT-GO T-Beam the I2C pins are by default SCL (SCK) is on pin 22 and SDA is PIN 21, 3.3V and GND pins are nearby so with a bit of realigning the PINS the screen pins can fit directly in the pin headers on the TT-GO T-Beam, see pics below:
+
+
 ### Recomended Boards
 * TT-GO T-Beam
