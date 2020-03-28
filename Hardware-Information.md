@@ -1,7 +1,7 @@
 # Supported Hardware
-To use Meshtastic you will need two or more ESP32 development boards equipped with LoRa radio. LoRa uses licence free radio spectrum in what is known as ISM bands (Industrial Scientific Medical). To run the accompanying Android app you need an Android phone or tablet that supports Bluetooth Low Energy (BLE). An IOS version of the app is planned to be released too.
+To use Meshtastic you will need two or more ESP32 development boards equipped with LoRa radio. LoRa uses licence free radio spectrum. To run the accompanying Android app you need an Android phone or tablet that supports Bluetooth Low Energy (BLE). An IOS version of the app is planned to be released too.
 ### LoRa frequency Bands
-There are several LoRa radio frequency bands supported and these vary by region, you will need to check your local country's laws to see what is legal and recommended in your country. Some countries have more than one frequency band available for use. The countries in the table below are what is applicable to those regions, if you live in a region not listed check [TTN Frequency Plans by Country](https://www.thethingsnetwork.org/docs/lorawan/frequencies-by-country.html) 
+There are several LoRa radio frequency bands supported and these vary by region, you will need to check your local country's laws to see what is legal and recommended in your country. Some countries have more than one frequency band available for use. The countries in the table below are what is applicable to those regions, if you live in a region not listed check [TTN Frequency Plans by Country](https://www.thethingsnetwork.org/docs/lorawan/frequencies-by-country.html). You will need to buy hardware that supports your band, boards are sold with different radios to support the different bands, though there is some overlap, Check Semtech sx127x datasheet. 
 
 Meshtastic configuration options name the bands as follows:
 
