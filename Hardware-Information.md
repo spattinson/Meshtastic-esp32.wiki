@@ -53,8 +53,8 @@ GPS RX||||12|34|
 M104 S220AXP192 power management chip address|||||0x34|
 ### TT-GO T-Beam
 ![TT-GO T-Beam front](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-tbeam1.0front.jpg)
-![TT-GO T-Beam rear](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-tbeam1.0rear.jpg)
-* TT-GO T-Beam V1.0 & v0.7 (T22) - This board is recommended since it has Ublox  Neo 6M or M8 GPS, HopeRF Lora module, an AXP192 power management module, and a socket on the rear for an 18650 lithium battery. They are available with and without screens, eg [Aliexpress T-Beam with screen](https://www.aliexpress.com/item/4000119152086.html) or [Aliexpress T-Beam without screen](https://www.aliexpress.com/item/32875743018.html) There are two main versions of this board 0.7 and 1.0 (newer), the default config is for the 1.0 version, the pins are slightly different for 0.7, but the older ones don't seem to be sold any more.
+![TT-GO T-Beam back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-tbeam1.0back.jpg)
+TT-GO T-Beam V1.0 & v0.7 (T22) - This board is recommended since it has Ublox Neo 6M or M8 GPS, HopeRF Lora module, an AXP192 power management module, and a battery holder on the rear for an 18650 lithium battery. They are available with and without screens, eg [Aliexpress T-Beam with screen](https://www.aliexpress.com/item/4000119152086.html) or [Aliexpress T-Beam without screen](https://www.aliexpress.com/item/32875743018.html) There are two main versions of this board 0.7 and 1.0 (newer), the default config is for the 1.0 version, the pins are slightly different for 0.7, the older ones don't seem to be sold any more.
 A screen is recommended for Bluetooth pairing, status/debug messages, direction finding etc. An OLED I2C SSD1306 0.96" 128x64px is currently supported. Without a screen you will need to connect your module to a USB port on your computers and use a serial terminal emulator set to 115200 bps to obtain the pairing code. If you buy a module without a screen you can buy one for only a few $€£. They are available in blue, white and dual blue/yellow, or blue/red the dual color have have a few rows of pixels at the top or bottom depending on which way you mount it, which are yellow/red and the rest of the screen is blue, so it's really two screens joined together. If you buy a screen to add later pay attention to the pin layout and make sure you buy an I2C screen not an SPI one. On TT-GO T-Beam the I2C pins are by default SCL (SCK) is on pin 22 and SDA is PIN 21, 3.3V and GND pins are nearby so with a bit of realigning the PINS the screen pins can fit directly in the pin headers on the TT-GO T-Beam, see pics below:
 ![Attach A screen](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ScreenOrientation.png)
 
@@ -71,7 +71,8 @@ Soldering optional. You do not necessarily need to solder the pins if you are no
 ![Heltec LoRa32 back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/HeltecLora32back.jpg)
 * Heltec WiFi LoRa32 - This board has a screen but no GPS, location info can be provided by the App instead, or you could get a Ublox GPS and attach it yourself. There is a socket/plug for an external battery. There are at least three variants of this board and clones. <Are they all pin compatible? Add a note on which ones are recommended???> [Aliexpress Heltec LoRa 32](https://www.aliexpress.com/item/4000844202406.html) Heltec also make a range of LoRa products called CubeCell  **These are not supported, they do not contain an ESP32**
 
+### tt-Go LoRa32
 ![TT-Go LoRa32 front](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-lora32-v2.1front.png)
 ![TT-Go LoRa32 back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-lora32-v2.1back.png)
 
-* TT-GO/Lily-Go LoRa32 with screen, and a socket for a battery but without GPS, has similar functionality to Heltec board.
+TT-GO LoRa32 with screen, and a socket for a battery but without GPS, has similar functionality to Heltec board.
