@@ -86,6 +86,6 @@ TT-GO LoRa32 with screen, a socket for a battery but without GPS, has similar fu
 
 ### 3d Printed Case
 There are some STL files available for 3d printed cases if you have access to a 3d printer:
-* TTGO T-Beam V0 & V1[design](https://www.thingiverse.com/thing:3773717) see this design by bsiege. has a GPS antenna holder to keep it away from the board which may help reception, the lid needs screws.
+* TTGO T-Beam V0 & V1  [design](https://www.thingiverse.com/thing:3773717) by bsiege. It has a GPS antenna holder to keep it away from the board which may help reception, the lid needs screws.
 * TTGO T_Beam V1 see this [design](https://www.thingiverse.com/thing:3830711) by rwanrooy or this [remix](https://www.thingiverse.com/thing:3949330) by 8ung. These have screwless snap fit lids. Take care sliding your T-Beam into the case the WiFi antenna can get caught quite easily and get damaged. 
 * Heltec Lora32 see this [design](https://www.thingiverse.com/thing:3125854) by ornotermes.
