@@ -34,6 +34,34 @@ Pin numbering.
 Soldering optional. You do not necessarily need to solder the pins if you are not confident with a soldering iron, just bend the pins slightly after fitment so the screen cannot fall off.
 
 ### Recomended Boards
+
+Name|TTGO Lora32 V1.0|TTGO Lora32 V2.0|TTGO Lora32 V2.1|TTGO T-BEAM V0.7|TTGO T-BEAM V1.0|Heltec Lora32
+----|----|----|----|----|----|----
+"platformio ""environment name"" for Meshtastic builds"|ttgo-lora32-v1|ttgo-lora32-v1|ttgo-lora32-v2|tbeam0.7|tbeam|heltec
+Lora radio control signals||||||
+SCK|5|5|5|5|5|5
+MISO|19|19|19|19|19|19
+MOSI|27|27|27|27|27|27
+SS|18|18|18|18|18|18
+RST|14|14|14|23|14|14
+DI0|26|26|26|26|26|26
+||||||
+I2C Adress|0x3c|0x3c|0x3c|0x3c|0x3c|0x3c
+SDA|21|21|4|21|21|4
+SCL|22|22|15|22|22|15
+oled reset||||||16
+||||||
+"vext_enable (enables power to display and LORA chip| active low)"||||||21
+||||||
+Battery voltage|||35|||
+LED|||25|14||25
+Button||||39|38|0
+||||||
+GPS TX||||15|12|
+GPS RX||||12|34|
+||||||
+M104 S220AXP192 power management chip address|||||0x34|
+
 * TT-GO T-Beam (T22) - This board is recomended since it has Ublox  Neo 6M or M8 GPS, HopeRF Lora module, an AXP192 power management module, and a socket on the rear for an 18650 lithium battery. They are available with and without screens, eg [Aliexpress T-Beam with screen](https://www.aliexpress.com/item/4000119152086.html) or [Aliexpress T-Beam without screen](https://www.aliexpress.com/item/32875743018.html) There are two main versions of this board 0.7 and 1.0 (newer), the default config is for the 1.0 version, the pins are slightly different for 0.7, but the older ones don't seem to be sold any more.
 * Heltec WiFi LoRa32 - This board has a screen but no GPS, location info can be provided by the App instead, or you could get a Ublox GPS and attach it yourself. There is a socket/plug for an external battery. There are at least three variants of this board and clones. <Are they all pin compatible? Add a note on which ones are recommended???> [Aliexpress Heltec LoRa 32](https://www.aliexpress.com/item/4000844202406.html) Heltec also make a range of LoRa products called CubeCell and  **These are not supported, they do not contain an ESP32**
 * TT-GO/Lily-Go also make an ESP32 board with LoRa, screen, and a socket for a battery but without GPS, not directly supported, but with the pin definitions it has similar functionality to Heltec board.
