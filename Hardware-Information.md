@@ -51,7 +51,7 @@ SDA|21|21|4|21|21|4
 SCL|22|22|15|22|22|15
 oled reset||||||16
 ||||||
-"vext_enable (enables power to display and LORA chip| active low)"||||||21
+"vext_enable (enables power to display and LORA chip active low)"||||||21
 ||||||
 Battery voltage|||35|||
 LED|||25|14||25
