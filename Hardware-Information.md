@@ -83,6 +83,7 @@ Soldering optional. You do not necessarily need to solder the pins if you are no
 ![TT-Go LoRa32 back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-lora32-v2.1back.png)
 
 TT-GO LoRa32 with screen, a socket for a battery but without GPS, has similar functionality to Heltec board.
+**IMPORTANT** Some of these boards were supplied with a fuse instead of a diode between USB Vbus and the battery positive. This results in the battery being over changed and [Catching Fire if left charging on USB](https://www.thethingsnetwork.org/community/berlin/post/warning-attention-users-of-ttgo21-v16-boards-labeled-t3_v16-on-pcb-battery-exploded-and-got-on-fire)
 
 ### 3d Printed Case
 There are some STL files available for 3d printed cases if you have access to a 3d printer:
