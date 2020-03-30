@@ -55,32 +55,32 @@ GPS RX||||12|34|
 M104 S220AXP192 power management chip address|||||0x34|
 ### TT-GO T-Beam
 [[images/ttgo-tbeam1.0front.png]]
-![TT-GO T-Beam back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-tbeam1.0back.png)
+[[images/ttgo-tbeam1.0back.png]]
 
 **TT-GO T-Beam V1.0 & v0.7 (T22) ** This board is recommended since it has Ublox Neo 6M or M8 GPS, HopeRF Lora module, an AXP192 power management module, and a battery holder on the rear for an 18650 lithium battery. They are available with and without screens, eg [Aliexpress T-Beam with screen](https://www.aliexpress.com/item/4000119152086.html) or [Aliexpress T-Beam without screen](https://www.aliexpress.com/item/32875743018.html) There are two main versions of this board 0.7 and 1.0 (newer), the pins are slightly different for 0.7, the older ones don't seem to be sold any more.
 
 A screen is recommended for Bluetooth pairing, status/debug messages, direction finding etc. An OLED I2C SSD1306 0.96" 128x64px is supported. Without a screen you will need to connect your board to a USB port on your computer and use a serial terminal emulator set to 115200 bps to obtain the pairing code. 
 
 If you buy a board without a screen you can buy a screen quite inexpensively and add it yourself. OLED Screens are available in blue, white and dual blue/yellow, or blue/red the dual color have have a few rows of pixels at one edge, which are yellow or red and the rest of the screen is blue. If you buy a screen to add later pay attention to the pin layout and make sure you buy an I2C screen not an SPI one. On TT-GO T-Beam the I2C pins are by default SCL (SCK) is pin 22 and SDA is pin 21, 3.3V and GND pins are nearby so with a bit of realigning the pins the screen can fit directly in the pin headers on the TT-GO T-Beam, see pics below:
-![Attach A screen](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ScreenOrientation.png)
+[[images/ScreenOrientation.png]]
 
 Bend pins to align with holes
 
-![Screen pins location](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ScreenPins.png)
+[[images/ScreenPins.png]]
 
 Pin numbering.
 
 Soldering optional. You do not necessarily need to solder the pins if you are not confident with a soldering iron, just bend the pins further slightly after fitment so the screen cannot fall off. It is easier to get the screen close to the board and the pins bent sufficiently if you remove the plastic spacer that is mounted on the pins in the screen.
 
 ### Heltec LoRa32
-![Heltec LoRa32 front](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/HeltecLora32Front.jpg)
-![Heltec LoRa32 back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/HeltecLora32back.jpg)
+[[images/HeltecLora32Front.jpg]]
+[[images/HeltecLora32back.jpg]]
 
 **Heltec WiFi LoRa32** This board has a screen but no GPS, location info can be provided by the App instead, or you could get a Ublox GPS and attach it yourself. There is a socket/plug for an external battery. There are three variants of this board and clones.  [Aliexpress Heltec LoRa 32](https://www.aliexpress.com/item/4000844202406.html) Heltec also make a range of LoRa products called CubeCell  **These are not supported, they do not contain an ESP32**
 
 ### TT-Go LoRa32
-![TT-Go LoRa32 front](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-lora32-v2.1front.png)
-![TT-Go LoRa32 back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-lora32-v2.1back.png)
+[[images/ttgo-lora32-v2.1front.png]]
+[[images/ttgo-lora32-v2.1back.png]]
 
 TT-GO LoRa32 with screen, a socket for a battery but without GPS, has similar functionality to Heltec board.
 **IMPORTANT** Some of these boards were supplied with a fuse instead of a diode between USB Vbus and the battery positive. This results in the battery being over changed and [Catching Fire if left charging on USB](https://www.thethingsnetwork.org/community/berlin/post/warning-attention-users-of-ttgo21-v16-boards-labeled-t3_v16-on-pcb-battery-exploded-and-got-on-fire)
