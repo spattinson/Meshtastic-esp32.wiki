@@ -1,1 +1,0 @@
-plug in USB cable
