@@ -54,7 +54,7 @@ GPS RX||||12|34|
 ||||||
 M104 S220AXP192 power management chip address|||||0x34|
 ### TT-GO T-Beam
-![TT-GO T-Beam front](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-tbeam1.0front.png)
+[[images/ttgo-tbeam1.0front.png]]
 ![TT-GO T-Beam back](https://github.com/spattinson/Meshtastic-esp32/raw/master/images/ttgo-tbeam1.0back.png)
 
 **TT-GO T-Beam V1.0 & v0.7 (T22) ** This board is recommended since it has Ublox Neo 6M or M8 GPS, HopeRF Lora module, an AXP192 power management module, and a battery holder on the rear for an 18650 lithium battery. They are available with and without screens, eg [Aliexpress T-Beam with screen](https://www.aliexpress.com/item/4000119152086.html) or [Aliexpress T-Beam without screen](https://www.aliexpress.com/item/32875743018.html) There are two main versions of this board 0.7 and 1.0 (newer), the pins are slightly different for 0.7, the older ones don't seem to be sold any more.
